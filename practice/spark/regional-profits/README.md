@@ -2,7 +2,7 @@
 
 *P&L by region. Before the board meeting.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/regional_profits)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/regional_profits)
 
 ## How it went
 
