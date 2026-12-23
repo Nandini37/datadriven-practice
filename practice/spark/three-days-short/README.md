@@ -1,8 +1,8 @@
-# 30-Day Page View Counts
+# Three Days Short
 
-*30 days of engagement. Quick snapshot.*
+*This year ends on December 28*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/30_day_page_view_counts)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/three_days_short)
 
 ## How it went
 
