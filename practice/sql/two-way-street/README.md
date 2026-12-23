@@ -1,6 +1,6 @@
 # Two-Way Street
 
-*A conversation reads the same from either side.*
+*A channel comes alive when somebody answers back.*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/two_way_street)
 
