@@ -24,7 +24,7 @@ Scored work from [DataDriven](https://datadriven.io/u/civil_owl_2867), committed
 | [In Plain View](./practice/spark/in-plain-view) | Spark | Easy | 2026-10-23 |
 | [Ghosts in the Scheduler](./practice/spark/ghosts-in-the-scheduler) | Spark | Easy | 2026-10-23 |
 | [Unclaimed Territory](./practice/sql/unclaimed-territory) | SQL | Medium | 2026-09-18 |
-| [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-09-18 |
+| [Sixty Minutes of Fame](./practice/sql/sixty-minutes-of-fame) | SQL | Medium | 2026-09-18 |
 | [The Missing Middle](./practice/sql/the-missing-middle) | SQL | Medium | 2026-09-17 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-09-17 |
 | [Two-Way Street](./practice/sql/two-way-street) | SQL | Medium | 2026-08-15 |
