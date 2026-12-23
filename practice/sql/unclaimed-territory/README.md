@@ -1,8 +1,8 @@
-# Regional Profits
+# Unclaimed Territory
 
-*P&L by region. Before the board meeting.*
+*Profit is coming out of nowhere*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/regional_profits)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/unclaimed_territory)
 
 ## How it went
 
