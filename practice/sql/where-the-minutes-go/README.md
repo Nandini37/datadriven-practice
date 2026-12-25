@@ -1,6 +1,6 @@
 # Where the Minutes Go
 
-*Attention piles up device by device. Find where it pools.*
+*A few screens swallowed the day*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/where_the_minutes_go)
 
