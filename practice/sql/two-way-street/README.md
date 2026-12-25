@@ -1,6 +1,6 @@
 # Two-Way Street
 
-*A channel comes alive when somebody answers back.*
+*Big talkers make terrible pen pals*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/two_way_street)
 
