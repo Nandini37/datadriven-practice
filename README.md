@@ -19,6 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/civil_owl_2867), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Price of Loyalty](./practice/spark/the-price-of-loyalty) | Spark | Hard | 2026-12-26 |
 | [Excess Baggage](./practice/spark/excess-baggage) | Spark | Easy | 2026-12-26 |
 | [Ship It or Skip It](./practice/spark/ship-it-or-skip-it) | Spark | Easy | 2026-12-26 |
 | [The Unmatched](./practice/spark/the-unmatched) | Spark | Easy | 2026-12-26 |
