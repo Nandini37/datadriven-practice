@@ -19,6 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/civil_owl_2867), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-12-26 |
 | [Unclaimed Territory](./practice/spark/unclaimed-territory) | Spark | Medium | 2026-10-23 |
 | [Three Days Short](./practice/spark/three-days-short) | Spark | Medium | 2026-10-23 |
 | [In Plain View](./practice/spark/in-plain-view) | Spark | Easy | 2026-10-23 |
