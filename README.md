@@ -19,6 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/civil_owl_2867), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Other People's Vacations](./practice/python/other-people-s-vacations) | Python | Easy | 2026-12-26 |
 | [The Price of Loyalty](./practice/sql/the-price-of-loyalty) | SQL | Hard | 2026-12-26 |
 | [The Price of Loyalty](./practice/spark/the-price-of-loyalty) | Spark | Hard | 2026-12-26 |
 | [Excess Baggage](./practice/spark/excess-baggage) | Spark | Easy | 2026-12-26 |
