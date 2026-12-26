@@ -1,0 +1,167 @@
+{
+  "components": [
+    {
+      "id": "s_1798281700773_0",
+      "name": "Mongo_DB",
+      "type": "source",
+      "tags": [
+        {
+          "tag": "Schedule",
+          "values": [
+            "daily"
+          ]
+        },
+        {
+          "tag": "Delivery",
+          "values": [
+            "at least once"
+          ]
+        }
+      ],
+      "position": {
+        "x": 94,
+        "y": 95
+      }
+    },
+    {
+      "id": "s_1798281705037_1",
+      "name": "Stage_db",
+      "type": "storage",
+      "position": {
+        "x": 103,
+        "y": 95
+      }
+    },
+    {
+      "id": "s_1798281719555_2",
+      "name": "prod_db",
+      "type": "storage",
+      "tags": [
+        {
+          "tag": "Access control",
+          "values": [
+            "column mask (PII)"
+          ]
+        },
+        {
+          "tag": "Layout",
+          "values": [
+            "columnar"
+          ]
+        },
+        {
+          "tag": "Load strategy",
+          "values": [
+            "merge (upsert)"
+          ]
+        },
+        {
+          "tag": "History",
+          "values": [
+            "versioned (type 2)"
+          ]
+        }
+      ],
+      "position": {
+        "x": 111,
+        "y": 95
+      }
+    },
+    {
+      "id": "s_1798281721863_3",
+      "name": "quality_gate",
+      "type": "quality_gate",
+      "tags": [
+        {
+          "tag": "Data quality",
+          "values": [
+            "schema",
+            "completeness",
+            "uniqueness",
+            "validity",
+            "volume",
+            "severity error"
+          ]
+        },
+        {
+          "tag": "Alerting",
+          "values": [
+            "on quality failure"
+          ]
+        }
+      ],
+      "position": {
+        "x": 107,
+        "y": 95
+      }
+    },
+    {
+      "id": "s_1798281770621_4",
+      "name": "transform",
+      "type": "transform",
+      "tags": [
+        {
+          "tag": "Load strategy",
+          "values": [
+            "merge (upsert)"
+          ]
+        },
+        {
+          "tag": "Parallelism",
+          "values": [
+            "3 partitions"
+          ]
+        }
+      ],
+      "position": {
+        "x": 98,
+        "y": 95
+      }
+    },
+    {
+      "id": "s_1798282507057_9",
+      "name": "consumer",
+      "type": "consumer",
+      "tags": [
+        {
+          "tag": "Access control",
+          "values": [
+            "column mask (PII)"
+          ]
+        }
+      ],
+      "position": {
+        "x": 115,
+        "y": 95
+      }
+    }
+  ],
+  "connections": [
+    {
+      "from": "s_1798281700773_0",
+      "to": "s_1798281770621_4",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798281770621_4",
+      "to": "s_1798281705037_1",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798281705037_1",
+      "to": "s_1798281721863_3",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798281721863_3",
+      "to": "s_1798281719555_2",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798281719555_2",
+      "to": "s_1798282507057_9",
+      "type": "data_flow"
+    }
+  ],
+  "zones": []
+}
