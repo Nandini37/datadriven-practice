@@ -19,6 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/civil_owl_2867), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [First Light](./practice/sql/first-light) | SQL | Hard | 2026-12-26 |
 | [The Stable and the Restless](./practice/spark/the-stable-and-the-restless) | Spark | Hard | 2026-12-26 |
 | [The Order Line](./practice/spark/the-order-line) | Spark | Easy | 2026-12-26 |
 | [The Shape of a User](./practice/spark/the-shape-of-a-user) | Spark | Medium | 2026-12-26 |
