@@ -10,6 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/civil_owl_2867), committed
 
 | Week | Score | Rank | |
 |---|---:|---|---|
+| [Week 15: The Span](./weekly/week-15-the-span) | 0.8788 | #3 of 16 | [brief](https://datadriven.io/community/week-15) |
 | [Week 11: The Switchboard](./weekly/week-11-the-switchboard) | 0.8804 | #4 of 8 | [brief](https://datadriven.io/community/week-11) |
 | [Week 9: The Basket](./weekly/week-09-the-basket) | 0.0000 | #5 of 5 | [brief](https://datadriven.io/community/week-9) |
 | [Week 5: The Close](./weekly/week-05-the-close) | 0.0000 | #9 of 13 | [brief](https://datadriven.io/community/week-5) |
