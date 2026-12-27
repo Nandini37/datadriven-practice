@@ -20,6 +20,7 @@ Scored work from [DataDriven](https://datadriven.io/u/civil_owl_2867), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Fast Company](./practice/spark/fast-company) | Spark | Easy | 2026-12-27 |
 | [Workers of Their Own](./practice/spark/workers-of-their-own) | Spark | Easy | 2026-12-27 |
 | [Happy Enough](./practice/spark/happy-enough) | Spark | Easy | 2026-12-27 |
 | [Signs of Life](./practice/spark/signs-of-life) | Spark | Easy | 2026-12-27 |
