@@ -20,6 +20,7 @@ Scored work from [DataDriven](https://datadriven.io/u/civil_owl_2867), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Before They Go](./practice/spark/before-they-go) | Spark | Easy | 2026-12-27 |
 | [All at Once](./practice/pipeline_architecture/all-at-once) | Pipeline Architecture | Easy | 2026-12-26 |
 | [Other People's Vacations](./practice/python/other-people-s-vacations) | Python | Easy | 2026-12-26 |
 | [The Price of Loyalty](./practice/sql/the-price-of-loyalty) | SQL | Hard | 2026-12-26 |
