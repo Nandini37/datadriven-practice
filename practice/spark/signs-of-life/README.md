@@ -2,7 +2,7 @@
 
 *Support remembers the account you forgot*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/signs_of_life)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/signs_of_life)
 
 ## How it went
 
