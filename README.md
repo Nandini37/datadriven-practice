@@ -25,7 +25,7 @@ Scored work from [DataDriven](https://datadriven.io/u/civil_owl_2867), committed
 | [Workers of Their Own](./practice/spark/workers-of-their-own) | Spark | Easy | 2026-12-27 |
 | [Happy Enough](./practice/spark/happy-enough) | Spark | Easy | 2026-12-27 |
 | [Signs of Life](./practice/spark/signs-of-life) | Spark | Easy | 2026-12-27 |
-| [Signs of Life](./practice/sql/signs-of-life) | SQL | Easy | 2026-12-27 |
+| [Signs of Life](./practice/sql/signs-of-life) | SQL | Medium | 2026-12-27 |
 | [Before They Go](./practice/spark/before-they-go) | Spark | Easy | 2026-12-27 |
 | [All at Once](./practice/pipeline_architecture/all-at-once) | Pipeline Architecture | Easy | 2026-12-26 |
 | [Other People's Vacations](./practice/python/other-people-s-vacations) | Python | Easy | 2026-12-26 |
