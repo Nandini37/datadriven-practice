@@ -20,6 +20,7 @@ Scored work from [DataDriven](https://datadriven.io/u/civil_owl_2867), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Loved or Sold](./practice/spark/loved-or-sold) | Spark | Easy | 2026-12-31 |
 | [One Rung Down](./practice/spark/one-rung-down) | Spark | Medium | 2026-12-31 |
 | [Below the Line](./practice/spark/below-the-line) | Spark | Easy | 2026-12-30 |
 | [Worth Keeping](./practice/spark/worth-keeping) | Spark | Easy | 2026-12-30 |
